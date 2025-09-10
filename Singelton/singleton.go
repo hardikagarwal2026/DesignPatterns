@@ -23,12 +23,12 @@ func GetInstance() *ConfigManager{
 }
 
 //for setting settings
-func (c ConfigManager)Set(key, value string){
+func (c *ConfigManager)Set(key, value string){
 	c.settings[key] = value
 }
 
 //Getter for settings
-func(c ConfigManager)Get(key string)string{
+func(c *ConfigManager)Get(key string)string{
 	return c.settings[key]
 }
 
